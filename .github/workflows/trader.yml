@@ -1,0 +1,41 @@
+name: trader
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "prova = dati finti, nessun ordine"
+        type: choice
+        options: [vero, prova]
+        default: vero
+      forza:
+        description: "esegui l'ultima sveglia di oggi anche se in ritardo"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# Una sveglia alla volta.
+concurrency:
+  group: trader
+  cancel-in-progress: false
+
+jobs:
+  sveglia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }} # sempre l'ultimo stato salvato
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - run: node --test
+      - run: node src/run.mjs ${{ inputs.modo == 'prova' && '--fake' || '' }} ${{ inputs.forza && '--force' || '' }}
+        env:
+          ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
+          ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
