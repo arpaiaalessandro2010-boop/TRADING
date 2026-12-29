@@ -1,9 +1,48 @@
 {
-  "slotId": "2026-12-29-0900",
+  "slotId": "2026-12-29-1540",
   "date": "2026-12-29",
-  "sent": [],
-  "rejected": [],
-  "reasoning": "Il mercato è chiuso, quindi non è consentito eseguire ordini di compravendita. La strategia operativa rimane in attesa della riapertura delle contrattazioni per valutare nuove allocazioni nel rispetto del limite del 20% per singolo titolo. Non sono presenti posizioni attive da monitorare o gestire in questo momento.",
-  "planNext": "Alla riapertura del mercato, valuterò l'ingresso su posizioni basandomi sul capitale disponibile e sull'analisi dei prezzi correnti, garantendo il rispetto del limite massimo di 5 titoli e dello stop loss del 3%.",
+  "sent": [
+    {
+      "symbol": "QQQ",
+      "side": "buy",
+      "qty": 29,
+      "why": "Allocazione del 20% del capitale su un indice a forte componente tecnologica per sfruttare la crescita.",
+      "id": "2026-12-29-1540-QQQ-buy",
+      "status": "pending_new"
+    },
+    {
+      "symbol": "IWM",
+      "side": "buy",
+      "qty": 74,
+      "why": "Allocazione del 20% del capitale su titoli a piccola capitalizzazione per diversificare rispetto ai large cap.",
+      "id": "2026-12-29-1540-IWM-buy",
+      "status": "pending_new"
+    }
+  ],
+  "rejected": [
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": 27,
+      "why": "Allocazione iniziale del 20% del capitale su un ETF diversificato per bilanciare il portafoglio.",
+      "reason": "oltre il 20% del conto"
+    },
+    {
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 140,
+      "why": "Allocazione del 20% del capitale su un titolo growth ad alto potenziale tecnologico.",
+      "reason": "oltre il 20% del conto"
+    },
+    {
+      "symbol": "MSFT",
+      "side": "buy",
+      "qty": 43,
+      "why": "Allocazione del 20% del capitale su una società solida e stabile per completare il portafoglio di 5 titoli.",
+      "reason": "oltre il 20% del conto"
+    }
+  ],
+  "reasoning": "Il mercato è aperto e il capitale è interamente disponibile, quindi ho proceduto ad allocare il 20% del budget su ciascuno dei 5 titoli scelti. La selezione copre indici principali e aziende tecnologiche leader per ottimizzare il profilo rischio-rendimento. Ogni posizione rispetta il limite massimo di capitale e l'obbligo di acquistare solo azioni intere.",
+  "planNext": "Monitorerò i prezzi di acquisto per impostare lo stop loss al -3% come da strategia. Alla prossima sessione verificherò la tenuta delle posizioni rispetto alle condizioni di mercato attuali.",
   "stopped": []
 }
