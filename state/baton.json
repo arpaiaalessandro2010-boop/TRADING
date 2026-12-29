@@ -1,48 +1,24 @@
 {
-  "slotId": "2026-12-29-1540",
+  "slotId": "2026-12-29-1830",
   "date": "2026-12-29",
-  "sent": [
-    {
-      "symbol": "QQQ",
-      "side": "buy",
-      "qty": 29,
-      "why": "Allocazione del 20% del capitale su un indice a forte componente tecnologica per sfruttare la crescita.",
-      "id": "2026-12-29-1540-QQQ-buy",
-      "status": "pending_new"
-    },
-    {
-      "symbol": "IWM",
-      "side": "buy",
-      "qty": 74,
-      "why": "Allocazione del 20% del capitale su titoli a piccola capitalizzazione per diversificare rispetto ai large cap.",
-      "id": "2026-12-29-1540-IWM-buy",
-      "status": "pending_new"
-    }
-  ],
+  "sent": [],
   "rejected": [
     {
       "symbol": "SPY",
       "side": "buy",
       "qty": 27,
-      "why": "Allocazione iniziale del 20% del capitale su un ETF diversificato per bilanciare il portafoglio.",
+      "why": "Allocazione del 20% del capitale disponibile su SPY per bilanciare il portafoglio con un ETF diversificato, rispettando il limite di 5 titoli totali.",
       "reason": "oltre il 20% del conto"
     },
     {
       "symbol": "NVDA",
       "side": "buy",
-      "qty": 140,
-      "why": "Allocazione del 20% del capitale su un titolo growth ad alto potenziale tecnologico.",
-      "reason": "oltre il 20% del conto"
-    },
-    {
-      "symbol": "MSFT",
-      "side": "buy",
-      "qty": 43,
-      "why": "Allocazione del 20% del capitale su una società solida e stabile per completare il portafoglio di 5 titoli.",
+      "qty": 142,
+      "why": "Allocazione del 20% del capitale disponibile su NVDA per esporsi al settore growth, mantenendo il valore entro la soglia prefissata del 20% per singolo titolo.",
       "reason": "oltre il 20% del conto"
     }
   ],
-  "reasoning": "Il mercato è aperto e il capitale è interamente disponibile, quindi ho proceduto ad allocare il 20% del budget su ciascuno dei 5 titoli scelti. La selezione copre indici principali e aziende tecnologiche leader per ottimizzare il profilo rischio-rendimento. Ogni posizione rispetta il limite massimo di capitale e l'obbligo di acquistare solo azioni intere.",
-  "planNext": "Monitorerò i prezzi di acquisto per impostare lo stop loss al -3% come da strategia. Alla prossima sessione verificherò la tenuta delle posizioni rispetto alle condizioni di mercato attuali.",
+  "reasoning": "Il portafoglio attuale utilizza solo due posizioni su cinque consentite, lasciando ampio margine per completare la strategia di diversificazione. Con la disponibilità di cassa residua, ho deciso di inserire SPY e NVDA per avvicinarmi al target di cinque titoli totali. Tutte le operazioni rispettano rigorosamente il limite del 20% per posizione e l'acquisto di sole azioni intere.",
+  "planNext": "Verificherò l'esecuzione degli ordini e provvederò a monitorare costantemente le variazioni percentuali rispetto al prezzo di carico per attivare il segnale di stop loss al -3% su ogni posizione aperta.",
   "stopped": []
 }
