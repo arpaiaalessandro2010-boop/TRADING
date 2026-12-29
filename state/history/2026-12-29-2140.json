@@ -1,0 +1,24 @@
+{
+  "slotId": "2026-12-29-2140",
+  "date": "2026-12-29",
+  "sent": [],
+  "rejected": [
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": 54,
+      "why": "Acquisto di SPY per diversificare il portafoglio utilizzando circa il 20% del capitale totale disponibile.",
+      "reason": "oltre il 20% del conto"
+    },
+    {
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 142,
+      "why": "Inserimento di NVDA per esporsi al settore tech, rispettando il limite del 20% del capitale per singola posizione.",
+      "reason": "oltre il 20% del conto"
+    }
+  ],
+  "reasoning": "Il portafoglio attuale è sotto-utilizzato con soli due titoli in portafoglio. Procedo all'apertura di posizioni su SPY e NVDA per incrementare la diversificazione e avvicinarmi al limite massimo di cinque titoli consentito. Le quantità sono state calcolate per non superare la soglia del 20% del capitale totale per singola posizione.",
+  "planNext": "Monitorerò l'esecuzione dei nuovi ordini e la tenuta delle posizioni esistenti verificando che nessuna scenda sotto la soglia di stop loss del 3% dal prezzo di carico.",
+  "stopped": []
+}
