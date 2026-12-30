@@ -1,0 +1,9 @@
+{
+  "slotId": "2026-12-30-2140",
+  "date": "2026-12-30",
+  "sent": [],
+  "rejected": [],
+  "reasoning": "Il mercato è attualmente chiuso e la strategia prevede di non proporre nuovi ordini in questa fase. Le posizioni esistenti su IWM e QQQ richiedono monitoraggio continuo in attesa dell'apertura per verificare l'eventuale attivazione degli stop loss. Il portafoglio rimane entro i limiti di rischio prefissati.",
+  "planNext": "Alla prossima apertura di mercato verificherò se le posizioni su IWM e QQQ hanno toccato la soglia di stop loss del -3%. Valuterò l'allocazione del capitale rimanente su altri titoli dell'universo solo se le condizioni tecniche saranno favorevoli e se il limite di 5 posizioni non verrà superato.",
+  "stopped": []
+}
