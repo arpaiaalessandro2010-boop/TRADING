@@ -1,0 +1,9 @@
+{
+  "slotId": "2026-12-30-0900",
+  "date": "2026-12-30",
+  "sent": [],
+  "rejected": [],
+  "reasoning": "Il mercato è attualmente chiuso, pertanto non è possibile eseguire nuove operazioni di compravendita secondo le linee guida stabilite. Il portafoglio presenta attualmente due posizioni aperte, IWM e QQQ, che saranno monitorate alla riapertura per verificare l'andamento rispetto al prezzo di carico. Non verranno aggiunti nuovi titoli in questa fase per rispettare la politica di non operare a mercato chiuso.",
+  "planNext": "Alla riapertura dei mercati controllerò le performance delle posizioni esistenti per verificare l'eventuale attivazione degli stop loss al -3% e valuterò l'opportunità di inserire nuovi titoli tra quelli dell'universo consentito per completare il portafoglio.",
+  "stopped": []
+}
