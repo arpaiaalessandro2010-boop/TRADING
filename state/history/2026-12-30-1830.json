@@ -1,0 +1,24 @@
+{
+  "slotId": "2026-12-30-1830",
+  "date": "2026-12-30",
+  "sent": [],
+  "rejected": [
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": 27,
+      "why": "Il capitale residuo permette l'acquisto di 27 azioni SPY rispettando il vincolo del 20% sul capitale totale.",
+      "reason": "oltre il 20% del conto"
+    },
+    {
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 144,
+      "why": "Il capitale residuo permette l'acquisto di 144 azioni NVDA rispettando il vincolo del 20% sul capitale totale.",
+      "reason": "oltre il 20% del conto"
+    }
+  ],
+  "reasoning": "Il portafoglio attuale utilizza solo due posizioni, lasciando ampio margine per la diversificazione richiesta. Ho calcolato la quota massima investibile per singolo titolo in circa 19887 euro per rispettare il limite del 20%. Le nuove posizioni su SPY e NVDA rientrano pienamente in questo limite di allocazione del capitale.",
+  "planNext": "Monitorerò la tenuta delle quattro posizioni aperte per prevenire il superamento della soglia di stop loss del -3%. Valuterò l'ingresso su un quinto titolo solo in presenza di un aumento della liquidità o di un riequilibrio del portafoglio.",
+  "stopped": []
+}
