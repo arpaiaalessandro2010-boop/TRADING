@@ -1,9 +1,24 @@
 {
-  "slotId": "2026-12-30-0900",
+  "slotId": "2026-12-30-1540",
   "date": "2026-12-30",
   "sent": [],
-  "rejected": [],
-  "reasoning": "Il mercato è attualmente chiuso, pertanto non è possibile eseguire nuove operazioni di compravendita secondo le linee guida stabilite. Il portafoglio presenta attualmente due posizioni aperte, IWM e QQQ, che saranno monitorate alla riapertura per verificare l'andamento rispetto al prezzo di carico. Non verranno aggiunti nuovi titoli in questa fase per rispettare la politica di non operare a mercato chiuso.",
-  "planNext": "Alla riapertura dei mercati controllerò le performance delle posizioni esistenti per verificare l'eventuale attivazione degli stop loss al -3% e valuterò l'opportunità di inserire nuovi titoli tra quelli dell'universo consentito per completare il portafoglio.",
+  "rejected": [
+    {
+      "symbol": "SPY",
+      "side": "buy",
+      "qty": 27,
+      "why": "Il capitale disponibile consente di diversificare ulteriormente il portafoglio acquistando 27 azioni di SPY entro il limite del 20% del capitale totale.",
+      "reason": "oltre il 20% del conto"
+    },
+    {
+      "symbol": "NVDA",
+      "side": "buy",
+      "qty": 145,
+      "why": "Aggiungo NVDA per sfruttare la liquidità residua, rispettando il vincolo del 20% sul capitale totale per singolo titolo.",
+      "reason": "oltre il 20% del conto"
+    }
+  ],
+  "reasoning": "Il mercato è aperto e il capitale cash disponibile permette di incrementare l'esposizione verso gli asset del paniere. Ho deciso di aprire posizioni su SPY e NVDA per ottimizzare la diversificazione del portafoglio nel rispetto del limite di 5 titoli. Le posizioni esistenti in IWM e QQQ rimangono attive e monitorate per il rispetto dello stop loss al -3%.",
+  "planNext": "Monitorerò i prezzi di carico di tutti i titoli in portafoglio per attivare gli stop loss qualora le quotazioni dovessero toccare la soglia del -3%. Valuterò l'ingresso su un quinto titolo dell'universo consentito solo dopo aver verificato la tenuta delle posizioni attuali.",
   "stopped": []
 }
