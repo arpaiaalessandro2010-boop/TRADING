@@ -1,0 +1,11 @@
+{
+  "slotId": "2026-12-31-2140",
+  "date": "2026-12-31",
+  "sent": [],
+  "rejected": [],
+  "reasoning": "Il mercato è attualmente chiuso, pertanto come da istruzioni non è possibile inviare nuovi ordini. Le posizioni attuali in portafoglio sono in linea con il piano di gestione del rischio e non hanno raggiunto la soglia di stop loss del 3%. Manteniamo l'allocazione attuale in attesa della riapertura delle contrattazioni per valutare eventuali movimenti significativi.",
+  "planNext": "Alla riapertura del mercato verificherò se i prezzi di SPY e QQQ si mantengono al di sopra dei livelli critici. Valuterò l'allocazione della liquidità residua su altri titoli dell'universo, assicurandomi sempre di rispettare il limite massimo del 20% per singolo titolo.",
+  "stopped": [
+    "IWM"
+  ]
+}
