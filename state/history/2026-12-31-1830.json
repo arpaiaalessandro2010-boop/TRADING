@@ -1,0 +1,20 @@
+{
+  "slotId": "2026-12-31-1830",
+  "date": "2026-12-31",
+  "sent": [
+    {
+      "symbol": "IWM",
+      "side": "sell",
+      "qty": 74,
+      "why": "stop loss: -3.2% dal carico",
+      "id": "2026-12-31-1830-IWM-sell",
+      "status": "pending_new"
+    }
+  ],
+  "rejected": [],
+  "reasoning": "Il portafoglio attuale si trova in una fase di consolidamento con le posizioni esistenti che mostrano variazioni giornaliere contenute. Considerando le regole di gestione, ho deciso di non aprire nuove posizioni per evitare un'eccessiva esposizione al rischio di mercato. Le posizioni su IWM, QQQ e SPY restano attive e al di sopra dei livelli di stop loss prefissati al 3%. Pertanto, la strategia rimane prudente in attesa di segnali più definiti.",
+  "planNext": "Monitorerò costantemente le performance dei titoli in portafoglio per assicurarmi che nessuno violi la soglia di stop loss del 3%. Valuterò l'ingresso su altri titoli dell'universo solo se la liquidità disponibile permetterà ulteriori allocazioni rispettando rigorosamente il limite del 20% per singolo titolo.",
+  "stopped": [
+    "IWM"
+  ]
+}

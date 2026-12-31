@@ -1,26 +1,20 @@
 {
-  "slotId": "2026-12-31-1540",
+  "slotId": "2026-12-31-1830",
   "date": "2026-12-31",
   "sent": [
     {
-      "symbol": "SPY",
-      "side": "buy",
-      "qty": 27,
-      "why": "Allocazione del 20% del capitale totale su SPY per diversificare il portafoglio approfittando della liquidità residua.",
-      "id": "2026-12-31-1540-SPY-buy",
+      "symbol": "IWM",
+      "side": "sell",
+      "qty": 74,
+      "why": "stop loss: -3.2% dal carico",
+      "id": "2026-12-31-1830-IWM-sell",
       "status": "pending_new"
     }
   ],
-  "rejected": [
-    {
-      "symbol": "NVDA",
-      "side": "buy",
-      "qty": 146,
-      "why": "Allocazione del 20% del capitale totale su NVDA per sfruttare l'esposizione al settore tecnologico rispettando il limite di 5 titoli.",
-      "reason": "oltre il 20% del conto"
-    }
-  ],
-  "reasoning": "Il portafoglio attuale utilizza solo due posizioni, pertanto aggiungo SPY e NVDA per diversificare sfruttando il capitale in eccesso. Ogni nuova posizione rispetta rigorosamente il limite del 20% del totale equity. Le posizioni esistenti su IWM e QQQ restano in essere monitorando la tenuta del supporto rispetto allo stop loss prefissato.",
-  "planNext": "Verificherò se le nuove posizioni su SPY e NVDA hanno mantenuto le soglie di rischio e monitorerò eventuali attivazioni degli stop loss del 3% su tutti i titoli in portafoglio.",
-  "stopped": []
+  "rejected": [],
+  "reasoning": "Il portafoglio attuale si trova in una fase di consolidamento con le posizioni esistenti che mostrano variazioni giornaliere contenute. Considerando le regole di gestione, ho deciso di non aprire nuove posizioni per evitare un'eccessiva esposizione al rischio di mercato. Le posizioni su IWM, QQQ e SPY restano attive e al di sopra dei livelli di stop loss prefissati al 3%. Pertanto, la strategia rimane prudente in attesa di segnali più definiti.",
+  "planNext": "Monitorerò costantemente le performance dei titoli in portafoglio per assicurarmi che nessuno violi la soglia di stop loss del 3%. Valuterò l'ingresso su altri titoli dell'universo solo se la liquidità disponibile permetterà ulteriori allocazioni rispettando rigorosamente il limite del 20% per singolo titolo.",
+  "stopped": [
+    "IWM"
+  ]
 }
