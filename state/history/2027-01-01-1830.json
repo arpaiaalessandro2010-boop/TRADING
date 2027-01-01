@@ -1,0 +1,9 @@
+{
+  "slotId": "2027-01-01-1830",
+  "date": "2027-01-01",
+  "sent": [],
+  "rejected": [],
+  "reasoning": "Il mercato è attualmente chiuso, pertanto come da istruzioni non è possibile effettuare alcuna operazione di compravendita. Le posizioni aperte su SPY e QQQ sono mantenute nel rispetto della strategia di lungo periodo. Nessun titolo ha violato il limite di stop loss del 3% rispetto al prezzo di carico.",
+  "planNext": "All'apertura della prossima sessione verificherò lo stato delle posizioni aperte rispetto agli stop loss prefissati. Successivamente valuterò l'impiego della liquidità disponibile per completare il portafoglio con altri asset selezionati.",
+  "stopped": []
+}
